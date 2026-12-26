@@ -1,3 +1,6 @@
+<img width="1892" height="927" alt="image" src="https://github.com/user-attachments/assets/d0351f4a-aadb-4e85-ba3e-0b4d83bd3f15" />
+
+
 # DevConnect
 
 DevConnect is a responsive, single-user project and task workspace built with React, FastAPI and SQLAlchemy. It provides private projects, task tracking, priorities, due dates and a dashboard. It is a portfolio MVP, not yet a production-hardened SaaS product.
